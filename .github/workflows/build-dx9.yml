@@ -2,6 +2,7 @@
 name: DirectX 9 Build and Tests
 
 on:
+  workflow_dispatch:
   push:
     branches: [ "main", "develop" ]
   pull_request:
